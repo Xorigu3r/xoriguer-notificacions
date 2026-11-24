@@ -6,10 +6,10 @@
   src: url('fonts/Montserrat-ExtraBold.ttf') format('truetype');
 }
 :root {
-  --fons: #0A0B0E;
-  --fons2: #14161B;
-  --fons3: #1D2027;
-  --linia: #2A2E37;
+  --fons: #1E2A3B;
+  --fons2: #27354A;
+  --fons3: #31405A;
+  --linia: #41506A;
   --crema: #F6EFE2;
   --suau: #A9A397;
   --taronja: #FFA82E;
@@ -21,7 +21,7 @@
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
-html, body { margin: 0; background: var(--fons); color: var(--crema); font-family: var(--text); font-size: 16px; line-height: 1.4; }
+html, body { margin: 0; background: linear-gradient(180deg,#24344A 0%,#1A2533 100%) fixed, var(--fons); color: var(--crema); font-family: var(--text); font-size: 16px; line-height: 1.4; }
 body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); min-height: 100vh; }
 h1, h2, h3, legend { font-family: var(--titol); font-weight: 800; letter-spacing: .01em; margin: 0 0 .5em; }
 h2 { font-size: 1.25rem; }
@@ -129,7 +129,7 @@ button.perill { color: #ff8b7a; border-color: rgba(217,52,30,.5); background: tr
 
 /* Pestanyes */
 .pestanyes { position: fixed; bottom: 0; left: 0; right: 0; display: grid; grid-template-columns: repeat(5, 1fr);
-  background: #0E1014; border-top: 1px solid var(--linia); padding-bottom: env(safe-area-inset-bottom); z-index: 6; }
+  background: #1A2533; border-top: 1px solid var(--linia); padding-bottom: env(safe-area-inset-bottom); z-index: 6; }
 .pestanyes button { background: none; border: 0; border-radius: 0; padding: 8px 0 10px; color: var(--suau); font-size: .75rem; display: flex; flex-direction: column; align-items: center; gap: 3px; }
 .pestanyes svg { width: 24px; height: 24px; fill: currentColor; }
 .pestanyes button.activa { color: var(--taronja); }
