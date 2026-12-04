@@ -160,7 +160,7 @@ if (typeof document !== 'undefined') (() => {
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const natiu = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
   const N = natiu ? window.Capacitor.registerPlugin('Notificacions') : null;
-  const VERSIO = '1.3.4';
+  const VERSIO = '1.3.5';
   // Idioma: el desat (ajust «idioma», còpia a localStorage per traduir abans de pintar); buit = el del sistema
   let idiomaDesat = '';
   try { idiomaDesat = JSON.parse(localStorage.getItem('idioma')) || ''; } catch { /* res */ }
