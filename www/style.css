@@ -33,7 +33,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 /* Capçalera amb la marca */
 .cap { display: flex; align-items: center; gap: 10px; padding: calc(12px + env(safe-area-inset-top)) 16px 10px;
-  background: linear-gradient(180deg, #111318, var(--fons)); border-bottom: 1px solid var(--linia); position: sticky; top: 0; z-index: 5; }
+  background: linear-gradient(180deg, #24344A, var(--fons)); border-bottom: 1px solid var(--linia); position: sticky; top: 0; z-index: 5; }
 .cap-falco { width: 54px; height: 54px; object-fit: contain; }
 .marca { line-height: 1; }
 .marca-mot { font-family: var(--titol); font-weight: 800; font-size: 30px; white-space: nowrap; color: var(--crema); }
